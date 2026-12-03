@@ -176,7 +176,7 @@ export default function Portfolio() {
           </h1>
 
           <p className="text-lg md:text-xl text-zinc-400 max-w-2xl leading-relaxed mb-10 font-light">
-            Hi, I&apos;m <span className="text-zinc-100 font-medium">Pramoda Katipearachchi</span> — a BSc (Hons) IT graduate from the University of Moratuwa specializing in full-stack platforms, cloud infrastructure, and applied AI.
+            Hi, I&apos;m <span className="text-zinc-100 font-medium">Pramoda Sampath Priyadarshana</span> — a BSc (Hons) IT graduate from the University of Moratuwa specializing in full-stack platforms, cloud infrastructure, and applied AI.
           </p>
 
           <div className="flex flex-wrap gap-3.5">
@@ -421,7 +421,7 @@ export default function Portfolio() {
             </div>
 
             <footer className="pt-8 border-t border-white/5 text-xs text-zinc-500 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <p>© {new Date().getFullYear()} Pramoda Katipearachchi. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} Pramoda Sampath Priyadarshana. All rights reserved.</p>
               <p>Built with Next.js & Tailwind CSS · Hosted on DigitalOcean</p>
             </footer>
           </div>
