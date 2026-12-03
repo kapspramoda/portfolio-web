@@ -400,7 +400,7 @@ export default function Portfolio() {
                 href="mailto:pramodakaps@gmail.com"
                 className="px-8 py-4 bg-white text-black font-semibold rounded-full hover:bg-zinc-200 transition-colors text-sm"
               >
-                pramodakaps@gmail.com
+                kapspramoda@gmail.com
               </a>
               <Link
                 href="https://www.linkedin.com/in/pramoda-katipearachchi"
