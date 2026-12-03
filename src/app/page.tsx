@@ -403,7 +403,7 @@ export default function Portfolio() {
                 kapspramoda@gmail.com
               </a>
               <Link
-                href="https://www.linkedin.com/in/pramoda-katipearachchi"
+                href="https://www.linkedin.com/in/pramoda-katipearachchi-a57562283"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-7 py-4 bg-zinc-900 border border-white/10 text-white font-medium rounded-full hover:bg-zinc-800 transition-colors text-sm"
